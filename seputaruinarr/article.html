@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artikel - SeputarUINAr</title>
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <script src="js/data.js" defer></script>
+  <script src="js/article.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <div class="header-main">
+        <div class="logo">
+          <div class="logo-icon">S</div>
+          <div class="logo-text">
+            <h1>SeputarUINAr</h1>
+            <p>Portal Berita Resmi UIN Ar-Raniry Banda Aceh</p>
+          </div>
+        </div>
+
+        <a class="btn btn-outline back-link" href="index.html">← Kembali</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-page">
+    <div class="container article-wrap">
+      <article id="articleContainer" class="article-card"></article>
+
+      <section class="article-actions" id="articleActions" hidden>
+        <button class="btn btn-primary" id="likeBtn">❤️ Suka</button>
+        <button class="btn btn-outline" id="shareBtn">🔗 Bagikan</button>
+      </section>
+
+      <section class="comments" id="commentsSection">
+        <h3>Komentar</h3>
+        <form class="comment-form" id="commentForm">
+          <input class="input" id="commentName" type="text" placeholder="Nama" required />
+          <textarea class="input" id="commentText" rows="3" placeholder="Tulis komentar..." required></textarea>
+          <button class="btn btn-primary" type="submit">Kirim</button>
+        </form>
+        <div id="commentList"></div>
+      </section>
+
+      <section class="related" id="relatedSection">
+        <h3>Artikel Terkait</h3>
+        <div class="news-grid" id="relatedGrid"></div>
+      </section>
+    </div>
+  </main>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 SeputarUINAr.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
